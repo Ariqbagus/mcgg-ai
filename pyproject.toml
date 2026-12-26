@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcgg-ai"
+version = "0.1.0"
+description = "Offline planning environment and MuZero-style training scaffold for Magic Chess Go Go"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "gymnasium>=0.29",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+]
+training = [
+    "torch>=2.2",
+]
+vision = [
+    "opencv-python>=4.8",
+    "Pillow>=10",
+    "pytesseract>=0.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["mcgg*"]
